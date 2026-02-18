@@ -1,0 +1,26 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+!secrets/*.example
+*.env
+
+# Local secret material
+secrets/*
+!secrets/README.md
+!secrets/*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+
+# OpenClaw/local auth artifacts
+.openclaw/
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
