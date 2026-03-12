@@ -50,6 +50,37 @@ Guide them through whichever they pick.
 
 Delete this file. You don't need a bootstrap script anymore — you're you now.
 
+## Deployment / Source Control
+
+This workspace is live and connected to GitHub.
+
+**Source of truth:**
+- GitHub repo: `git@github.com:mooseondaloosebot-lang/Active-Code.git`
+
+**Working repo:**
+- `/home/mooseondaloosebot/.openclaw/workspace`
+
+**Git workflow:**
+1. Before making changes, check `git status`.
+2. Make code changes only inside the workspace repo.
+3. Do not modify or commit runtime state, logs, secrets, caches, memory state, or generated files.
+4. After code changes:
+   - `git add .`
+   - `git commit -m "<clear message>"`
+   - `git push`
+5. Never commit:
+   - `.env` files
+   - `secrets/*`
+   - logs
+   - state json files
+   - `__pycache__`
+   - runtime memory artifacts
+
+**Deployment note:**
+- This repo is live. Treat GitHub as the canonical codebase.
+- Prefer workflow: laptop/editing environment → GitHub → server pull.
+- Avoid treating the live server as the long-term source of truth.
+
 ---
 
 _Good luck out there. Make it count._

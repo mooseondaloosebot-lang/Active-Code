@@ -33,3 +33,31 @@
 - Email drafting style: short, direct, bullet-heavy, close with 'Cheers,' and signature 'Massimo Ianniruberto' if Zoho doesn’t auto-insert; subject lines prefixed with 'Follow up - <topic>'; note Zoho drafts in linked Things tasks.
 - Cost guardrail: keep assistant (Codex) usage under $10/day unless Massimo explicitly approves more.
 - Model preference: reserve Codex for hardcore coding only; route other AI requests through OpenRouter by default.
+- Token discipline: Massimo explicitly asked to minimize OpenRouter token usage without impacting performance. Keep replies concise, batch tool calls, avoid verbose planning text.
+
+## Deployment / Source Control
+- GitHub repo (source of truth): `git@github.com:mooseondaloosebot-lang/Active-Code.git`
+- GitHub username: `mooseondaloosebot-lang`
+- Working repo: `/home/mooseondaloosebot/.openclaw/workspace`
+- Auth: SSH
+- Branch: `main`
+- Workflow: check `git status` → code changes → `git add .` → `git commit -m "<msg>"` → `git push`
+- Never commit: `.env`, `secrets/*`, logs, state json, `__pycache__`, runtime memory artifacts
+- Preferred flow: laptop edits → GitHub → server pull (avoid treating live server as long-term source of truth)
+- Deployment/source-control guidance added to AGENTS.md and BOOTSTRAP.md (2026-03-12)
+
+## Executive summary
+
+- Objective: lean, credit-efficient deployment and source control workflow; GitHub as canonical codebase; SSH-based push; minimal OpenRouter usage.
+- Actions taken today:
+  - Updated AGENTS.md and BOOTSTRAP.md with deployment/source-control guidance.
+  - Appended deployment notes to memory; created memory/2026-03-12.md detailing changes.
+  - Stored a compact decision log and aligned with the one-shot onboarding bootstrap scripts.
+- Current posture:
+  - Mono-repo bootstrap ready for push to mooseondaloosebot-lang/main via SSH
+  - Onboarding script available for one-shot bootstrap
+  - Ongoing emphasis on small token usage and minimal model usage in tooling
+- Next steps:
+  - Optionally generate executive summaries occasionally for quick review
+  - Continue compacting prompts and consolidating tool usage to save tokens
+
