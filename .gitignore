@@ -24,3 +24,15 @@ secrets/*
 *.swo
 .vscode/
 .idea/
+__pycache__/
+*.pyc
+*.log
+*.bak
+.env
+.env.*
+secrets/
+memory/
+zoho-drafts/
+*.json
+*.tsv
+*.txt

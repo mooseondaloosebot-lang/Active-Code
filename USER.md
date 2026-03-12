@@ -11,6 +11,10 @@ _Learn about the person you're helping. Update this as you go._
   America/Toronto
 - **Notes:**
   Canadian SaaS founder (Toronto-based), operating in financial services software.
+- **Email:**
+  mooseondaloosebot@gmail.com
+- **Builder profile:**
+  Tinkerer, not a coder (prefers step-by-step, low-code/no-code guidance).
 
 ## Context
 
